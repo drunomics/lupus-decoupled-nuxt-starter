@@ -26,6 +26,10 @@ The easiest way to try it is via [GitHub Codespaces](https://codespaces.new/drun
 
 See the [Play Online](https://lupus-decoupled.org/get-started/play-online) guide for details and alternative setups (shadcn/ui, Next.js).
 
+### Local setup with ddev
+
+[lupus-decoupled-project](https://github.com/drunomics/lupus-decoupled-project) runs this starter together with a Lupus Decoupled Drupal backend in ddev: `ddev start && ddev site-install`.
+
 ### StackBlitz
 
 You can also [launch it on StackBlitz](https://stackblitz.com/fork/github/drunomics/lupus-decoupled-nuxt-starter/tree/main?file=nuxt.config.ts) and connect it to a backend manually (see manual setup steps below).
